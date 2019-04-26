@@ -1,3 +1,3 @@
-Welcome to the Recipe-and-shoppingList-app wiki!
+#h1 Welcome to the Recipe-and-shoppingList-app wiki!
 
-Testing wiki
+##h2 Testing wiki
